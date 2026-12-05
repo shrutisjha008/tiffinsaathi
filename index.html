@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TiffinSaathi | Smart Tiffin Orders</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand-mark">🍱</div>
+    <div><h1>TiffinSaathi</h1><p>Your friendly tiffin order assistant</p></div>
+    <span class="status"><i></i> Demo</span>
+  </header>
+
+  <main class="layout">
+    <section class="intro">
+      <p class="eyebrow">SMART ORDER MANAGEMENT</p>
+      <h2>Less confusion.<br><span>More delicious days.</span></h2>
+      <p class="intro-copy">Turn everyday customer messages into clear, organised tiffin orders.</p>
+      <div class="stats">
+        <div><strong id="totalOrders">3</strong><small>Total orders</small></div>
+        <div><strong id="pendingOrders">2</strong><small>Need attention</small></div>
+        <div><strong>3</strong><small>Sample customers</small></div>
+      </div>
+    </section>
+
+    <section class="panel order-entry">
+      <div class="section-heading">
+        <div><p class="eyebrow">NEW MESSAGE</p><h3>Paste a customer order</h3></div>
+        <span class="sparkle">✦</span>
+      </div>
+      <label for="message">Customer message</label>
+      <textarea id="message" placeholder="Example: Hi, kal ke liye 2 regular veg tiffin chahiye. Name: Asha, delivery at 1 pm."></textarea>
+      <div class="entry-bottom">
+        <span class="hint">Works with simple English and Hinglish examples</span>
+        <button id="processBtn">Extract order ↗</button>
+      </div>
+      <p id="feedback" class="feedback" aria-live="polite"></p>
+    </section>
+
+    <section class="panel orders-panel">
+      <div class="section-heading">
+        <div><p class="eyebrow">ORDER DASHBOARD</p><h3>Today's tiffin orders</h3></div>
+        <span class="date-label">Demo data</span>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Customer</th><th>Order</th><th>Delivery</th><th>Status</th></tr></thead>
+          <tbody id="ordersBody">
+            <tr><td><strong>Asha Patel</strong><small>asha@example.com</small></td><td>2 × Veg</td><td>1:00 PM</td><td><span class="pill confirmed">Confirmed</span></td></tr>
+            <tr><td><strong>Rahul Sharma</strong><small>rahul@example.com</small></td><td>1 × Jain</td><td>12:30 PM</td><td><span class="pill pending">Pending</span></td></tr>
+            <tr><td><strong>Neha Singh</strong><small>neha@example.com</small></td><td>1 × Regular</td><td>1:15 PM</td><td><span class="pill pending">Pending</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="note">
+      <span>💡</span><p><strong>Prototype note:</strong> This is a front-end MVP demonstration. Order extraction currently uses simple demo rules; Superlinked SIE, real customer matching, and messaging integrations can be connected in the next development phase.</p>
+    </section>
+  </main>
+  <footer>Made with care · TiffinSaathi</footer>
+  <script src="script.js"></script>
+</body>
+</html>
